@@ -1,14 +1,13 @@
 # Quit Commands in Git
 
-Git itself does not have one single quit command.  
-Different situations use different quit commands.
+- Git itself does not have one single quit command.  
+- Different situations use different quit commands.
 
 ---
 
 # 1. Quit Vim Editor in Git
 
 Sometimes Git opens Vim for:
-
 - merge message
 - commit message
 - rebase message
@@ -25,46 +24,17 @@ Merge branch 'main'
 ---
 
 ## Quit Without Saving
-
-Press:
-
-```text
-Esc
-```
-
-Then type:
-
-```bash
-:q!
-```
-
-and press:
-
-```text
-Enter
-```
+- Press: `Esc`
+- Then type: `:q!`
+- Press: `Enter`
 
 ---
 
 ## Save and Quit
+- Press: `Esc`
+- Then type: `:wq`
+- Press: `Enter`
 
-Press:
-
-```text
-Esc
-```
-
-Then type:
-
-```bash
-:wq
-```
-
-Press:
-
-```text
-Enter
-```
 
 ---
 
@@ -78,11 +48,7 @@ git log
 
 ## To Quit
 
-```text
-q
-```
-
-Just press `q`.
+- Just press `q`.
 
 ---
 
@@ -96,9 +62,7 @@ git diff
 
 ## To Quit
 
-```text
-q
-```
+- Just press `q`.
 
 ---
 

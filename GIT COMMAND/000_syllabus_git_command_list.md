@@ -38,9 +38,11 @@
 - git status
 - git status -s
 - git rev-parse
+- git rev-parse --abbrev-ref HEAD
 - git show-ref
 - git symbolic-ref
 - git count-objects
+- git count-objects -v
 
 ---
 
